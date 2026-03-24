@@ -1,0 +1,12 @@
+# Ignore environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+.venv/
+
+# DB
+db.sqlite3
